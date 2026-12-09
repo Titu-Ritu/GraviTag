@@ -4,6 +4,10 @@ A multiplayer tag game for Roblox where players walk on walls and ceilings. It's
 
 Players queue for 1v1, 4, 6 or 8-player lobbies. One random player becomes the tagger, and tagging someone passes it on. The player who spends the least total time as the tagger wins. Every surface in the arena can be climbed, so chases go up walls, across ceilings and around corners.
 
+[![Watch the GraviTag gameplay video](https://img.youtube.com/vi/aU_YTc41_88/maxresdefault.jpg)](https://www.youtube.com/watch?v=aU_YTc41_88)
+
+*Click the image to watch the gameplay video on YouTube.*
+
 ## Features
 
 - **Surface-walking gravity system:** the game's signature mechanic. A spring holds the player at hover height above the current surface, and world gravity is cancelled with a VectorForce. Concave corners are detected with forward probes, and on convex edges the player wraps around. Momentum carries through every transition.
